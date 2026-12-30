@@ -1,0 +1,362 @@
+{
+  "schema": 1,
+  "repository": "https://github.com/thumbelina-project/vsxnova-roms",
+  "images": [
+    {
+      "id": "disk/disk.rom",
+      "path": "disk/disk.rom",
+      "size": 16384,
+      "sha256": "ba037df34fef08514866a05422bc40811ef1e08ec7664908671557e5257cbfbe",
+      "license": "Original copyright holders; no blanket source-code licence",
+      "provenance": "Unmodified Yamaha MSX-DOS 1 Disk ROM; also verified against CFI2/1/BabyOS/extra/extra/disk.rom; host services use physical-page fetch traps"
+    },
+    {
+      "id": "Nextor-3.0/nextor3-sunrise.rom",
+      "path": "Nextor-3.0/nextor3-sunrise.rom",
+      "size": 131072,
+      "sha256": "bcdbbeea08401a929acb6ce9f8689db67c56fcd56bd16fdffde8e6a9f4af9bd6",
+      "source_image_sha256": "0036e06d3560ff79f157d6715626b5f1d9b499dc0782b3c398feca292301799f",
+      "license": "Nextor upstream terms and Sunrise driver MIT; VSXNova dispatch GPL-3.0-or-later",
+      "provenance": "Nextor 3.0.1 SunriseIDE v0.1.9; VSXNova adds floppy dispatch and virtual controller and device identity strings",
+      "build_source": "tools/rom-images/build-nextor3-sunrise.py (VSXNova source tree)",
+      "upstream_release": "https://github.com/Konamiman/SunriseIDE-Nextor-driver/releases/tag/v0.1.9-blueMSX-v0.1.5-Nextor-3.0.1",
+      "source_url": "https://github.com/Konamiman/SunriseIDE-Nextor-driver/releases/download/v0.1.9-blueMSX-v0.1.5-Nextor-3.0.1/Nextor-3.0.1.SunriseIDE.ROM"
+    },
+    {
+      "id": "Nextor-3.0/nextor3.rom",
+      "path": "Nextor-3.0/nextor3.rom",
+      "size": 131072,
+      "sha256": "0f66c11580cb28176833cd06886e42d530d6fbca85539d1c8b86fb5bd7eaedba",
+      "source_image_sha256": "212f8e63ea3ff68f652499b24b95885d228d2f82a9c39795a602bef5b5df1fb3",
+      "license": "Nextor upstream terms; VSXNova driver construction under GPL-3.0-or-later",
+      "provenance": "Official Nextor 3.0.1 kernel, unmodified seven base banks, documented page-0/ASCII16 driver bank layout; virtual block driver ABI",
+      "build_source": "tools/rom-images/build-nextor3.py (VSXNova source tree)",
+      "upstream_release": "https://github.com/Konamiman/Nextor/releases/tag/kernel-v3.0.1",
+      "source_url": "https://github.com/Konamiman/Nextor/releases/download/kernel-v3.0.1/Nextor-3.0.1.base.dat"
+    },
+    {
+      "id": "disk/sunrise250.rom",
+      "path": "disk/sunrise250.rom",
+      "size": 65536,
+      "sha256": "0c5a1c9c7cd1d45fad3468a7eebcfa6d77b9f8231d48d99dc5bd13beedd1c07c",
+      "license": "Original copyright holders; no blanket source-code licence",
+      "provenance": "Unmodified Sunrise ATA/IDE BIOS 2.50 by Jon De Schrijder, dated 2013-01-29",
+      "upstream_release": "https://www.msx.org/downloads/ide-bios-v250"
+    },
+    {
+      "id": "extra/painter.rom",
+      "path": "extra/painter.rom",
+      "size": 65536,
+      "sha256": "62e646cc9f0d50422016f12a77995be5547649b5961b58c883ff4d48baac280f",
+      "optional": true,
+      "source_url": "https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Microsoft/MSX/PAINTER.ROM",
+      "provenance": "Yamaha THE PAINTER Ver1.0, copyright 1986; SHA1 7fd2a28c4fdaeb140f3c8c8fb90271b1472c97b9 independently published by MRC in 2013; verified 2026-11-06",
+      "license": "Original copyright holders; no blanket source-code licence"
+    },
+    {
+      "id": "kanji/kanji.rom",
+      "path": "kanji/kanji.rom",
+      "size": 262144,
+      "sha256": "d87ce758a7171870a2a3e7893e09cbba2bd68ee70b4d0f0e49dd2ecd60aafdd1",
+      "source_commit": "74fbe4ba",
+      "license": "Original copyright holders; no blanket source-code licence",
+      "provenance": "Kanji font ROM matching Panasonic FS-A1WX and other Panasonic models; SHA-1 5aff2d9b6efc723bc395b0f96f0adfa83cc54a49.",
+      "source_repository": "https://github.com/thumbelina-project/scorpent-m"
+    },
+    {
+      "id": "kanji/knjdrv.rom",
+      "path": "kanji/knjdrv.rom",
+      "size": 32768,
+      "sha256": "01f43988d825d48a46915199b6cd42ae1505bdf83d642511204c50ecdf95c741",
+      "source_commit": "74fbe4ba",
+      "license": "Original copyright holders; no blanket source-code licence",
+      "provenance": "Kanji BASIC driver matching Panasonic FS-A1WX and other models; SHA-1 1ef3956f7f918873fb9b031339bba45d1e5e5878.",
+      "source_repository": "https://github.com/thumbelina-project/scorpent-m"
+    },
+    {
+      "id": "msx1/basic.rom",
+      "path": "msx1/basic.rom",
+      "size": 16384,
+      "sha256": "019412265d54a42bbeb7772f588c7788c99f572a8bfeed16642cf45167a9077e",
+      "provenance": "Unmodified Yamaha MSX1 firmware supplied in the YIS archive",
+      "license": "Original copyright holders; no blanket source-code licence"
+    },
+    {
+      "id": "msx1/bios.rom",
+      "path": "msx1/bios.rom",
+      "size": 16384,
+      "sha256": "0adaadf9bf4c0c88ec976516cc52076f9236b8c618cc60df0da0f9d5e1b4a15b",
+      "provenance": "Unmodified Yamaha MSX1 firmware supplied in the YIS archive",
+      "license": "Original copyright holders; no blanket source-code licence"
+    },
+    {
+      "id": "msx2/basic.rom",
+      "path": "msx2/basic.rom",
+      "size": 16384,
+      "sha256": "2ee84dd7249dbf9a40f833d7b44a001703eae409d99dd792420cdb1305ec2753",
+      "provenance": "Unmodified Yamaha MSX2 firmware supplied in the YIS archive",
+      "license": "Original copyright holders; no blanket source-code licence"
+    },
+    {
+      "id": "msx2/bios.rom",
+      "path": "msx2/bios.rom",
+      "size": 16384,
+      "sha256": "039cec8af34f465d1131487bf21507cac5ebde40e7807a8f80262cccae20d16e",
+      "provenance": "Unmodified Yamaha MSX2 firmware supplied in the YIS archive",
+      "license": "Original copyright holders; no blanket source-code licence"
+    },
+    {
+      "id": "msx2/xbios.rom",
+      "path": "msx2/xbios.rom",
+      "size": 16384,
+      "sha256": "482a822df0111c09bb74d67e89eda62b7dfb47ff9672fa838a96da0237d987e8",
+      "provenance": "Unmodified Yamaha MSX2 firmware supplied in the YIS archive",
+      "license": "Original copyright holders; no blanket source-code licence"
+    },
+    {
+      "id": "msx2p/basic.rom",
+      "path": "msx2p/basic.rom",
+      "size": 16384,
+      "sha256": "d898690daa96de83be5ecd66f5c83af744358e2eeb6183f30b13eb24a9d25e08",
+      "source_commit": "74fbe4ba",
+      "license": "Original copyright holders; no blanket source-code licence",
+      "source_repository": "https://github.com/thumbelina-project/scorpent-m"
+    },
+    {
+      "id": "msx2p/bios.rom",
+      "path": "msx2p/bios.rom",
+      "size": 16384,
+      "sha256": "bfa249594a159440f49c91f80b0fa7427c4d49470b750e9c1f7a189025abcb3b",
+      "license": "Original copyright holders; no blanket source-code licence",
+      "provenance": "Unmodified lower half of the Panasonic FS-A1WX Main-ROM; the upper half matches msx2p/basic.rom"
+    },
+    {
+      "id": "msx2p/xbios.rom",
+      "path": "msx2p/xbios.rom",
+      "size": 16384,
+      "sha256": "28102677c25c4bfff6eeed33442b789a4cec58787d97e58adcccac8ecfc50d35",
+      "source_commit": "74fbe4ba",
+      "license": "Original copyright holders; no blanket source-code licence",
+      "provenance": "Panasonic FS-A1WX-family MSX2+ SUB-ROM with startup screen defaults modified at offsets 057e-0580. All other bytes match the catalogued FS-A1WX SUB-ROM SHA-1 fe0254cbfc11405b79e7c86c7769bd6322b04995.",
+      "source_repository": "https://github.com/thumbelina-project/scorpent-m"
+    },
+    {
+      "id": "net/cpm-netshell.rom",
+      "path": "net/cpm-netshell.rom",
+      "size": 16384,
+      "sha256": "89150d11d69c952f01e14e4a6357deb8b3b0de7fcd1b0499a20e57cc5eaac43e",
+      "source_image_sha256": "48199a46f90e24179342388f0beb533fe525231359ccf2d6c4c63ce607ea7d63",
+      "source_commit": "74fbe4ba",
+      "provenance": "Yamaha pupil CP/M 2.2 NET-SHELL with the mapper and RAM disk fixes from VSXNova 07ce9f2",
+      "license": "Original copyright holders; no blanket source-code licence",
+      "source_repository": "https://github.com/thumbelina-project/scorpent-m"
+    },
+    {
+      "id": "net/denyoeth.rom",
+      "path": "net/denyoeth.rom",
+      "size": 1712,
+      "sha256": "44ccda34e24e7110a2596f59da722b8993ff147abf772daff9ec554a8161551c",
+      "optional": true,
+      "source_url": "https://www.konamiman.com/msx/denyonet/denyoeth.rom",
+      "provenance": "Unmodified DenYoNet Ethernet UNAPI BIOS 1.5 by Konamiman",
+      "license": "Konamiman freeware; upstream terms"
+    },
+    {
+      "id": "net/denyotcp.rom",
+      "path": "net/denyotcp.rom",
+      "size": 7431,
+      "sha256": "6c9c639e04669990eaf73714ab83c711b88f6af71b2a3be527f18764f26649da",
+      "optional": true,
+      "source_url": "https://www.konamiman.com/msx/denyonet/denyotcp.rom",
+      "provenance": "Unmodified DenYoNet TCP/IP UNAPI BIOS 0.6 by Konamiman",
+      "license": "Konamiman freeware; upstream terms"
+    },
+    {
+      "id": "net/midinet.rom",
+      "path": "net/midinet.rom",
+      "size": 32768,
+      "sha256": "8d153c3458cf523b57ae1325cd23e72549baec0eabb17f500173e4503789f909",
+      "optional": true,
+      "provenance": "Yamaha Classroom Network 3.0 X.RNT.30.007 with the NPIP version check, split DOS RAM, BRECEIVE, BSEND and RATE fixes",
+      "license": "Original copyright holders; no blanket source-code licence",
+      "source_image_sha256": "68d6c0fe6fdda800befcb2f3da516806e456c042911b2c30dd29e6ccaae6913b",
+      "build_source": "tools/rom-images/build-midinet.py (VSXNova source tree)"
+    },
+    {
+      "id": "net/rs232.rom",
+      "path": "net/rs232.rom",
+      "size": 8192,
+      "sha256": "44851c4883ebe05b80408afa3e93ee3a4644eba3d0b05cff07a765f9e8b5c615",
+      "license": "Original copyright holders; no blanket source-code licence",
+      "provenance": "Unmodified Yamaha Serial I/O Unit first generation, RS232 BASIC X.RNT.10.002"
+    },
+    {
+      "id": "net/svi757-rs232.rom",
+      "path": "net/svi757-rs232.rom",
+      "size": 8192,
+      "sha256": "d496eee5645bc7fa704c3f92e6694f17dfe4ac18960b44b827f1756248ffdece",
+      "optional": true,
+      "source_url": "https://hansotten.file-hunter.com/uploads/files/RS232SVI.zip",
+      "provenance": "Unmodified Spectravideo SVI-757 RS-232C cartridge dump from the Hans Otten archive",
+      "license": "Original copyright holders; no blanket source-code licence"
+    },
+    {
+      "id": "sound/fs-ca1.rom",
+      "path": "sound/fs-ca1.rom",
+      "size": 131072,
+      "sha256": "3a5671111276287dd66feaedd038854bc9f376bbb115eb7b4c0ab1b6de4b552a",
+      "optional": true,
+      "source_commit": "f51802ab31570675f8a5fd1d846b79d869538075",
+      "source_url": "https://raw.githubusercontent.com/Abdess/retrobios/f51802ab31570675f8a5fd1d846b79d869538075/bios/Microsoft/MSX/share/systemroms/.variants/fs-ca1.rom.ebe7f408",
+      "provenance": "Unmodified Panasonic FS-CA1 MSX-AUDIO EPROM dump. SHA-1 36d47cf70618fdb460f97a8ceb75013ec4529063 matches the clean dump listed by openMSX.",
+      "license": "Original copyright holders; no blanket source-code licence"
+    },
+    {
+      "id": "sound/fv1/rom-bank.bin",
+      "path": "sound/fv1/rom-bank.bin",
+      "size": 4096,
+      "sha256": "39795fa900f25a14893a20d5db7a906a16868eb884cd6e4758e86f9f76ed7f25",
+      "optional": true,
+      "source_commit": "6feb3276757e229b69b1943e7858c6d4d04bd128",
+      "source_url": "https://github.com/mstratman/fv1-programs/tree/6feb3276757e229b69b1943e7858c6d4d04bd128/docs/files/spinsemi",
+      "provenance": "Seven published Spin FV-1 internal ROM effects by Keith Barr and Frank Thomson, assembled from the matching sources with the unpublished slot 5 filled with FF. See sound/fv1/NOTICE.md.",
+      "license": "Spin Semiconductor Open Reverb License"
+    },
+    {
+      "id": "sound/sfg-01.rom",
+      "path": "sound/sfg-01.rom",
+      "size": 16384,
+      "sha256": "deb1e9d4f1a8288d8e4ac1f6a23e285ff1d317017b2f914b89977770cd2145c2",
+      "optional": true,
+      "source_commit": "f51802ab31570675f8a5fd1d846b79d869538075",
+      "source_url": "https://raw.githubusercontent.com/Abdess/retrobios/f51802ab31570675f8a5fd1d846b79d869538075/bios/Microsoft/MSX/share/systemroms/sfg-01.rom",
+      "provenance": "Unmodified Yamaha SFG-01 music BIOS ROM. SHA-1 49a1750c10e407293af6bce27a02e99307ceba12 matches the openMSX extension catalogue.",
+      "license": "Original copyright holders; no blanket source-code licence"
+    },
+    {
+      "id": "sound/sfg-05.rom",
+      "path": "sound/sfg-05.rom",
+      "size": 32768,
+      "sha256": "e200733119be57298cf37687b05ca448039cc54554253d46ce49c9ecf9d1e4ad",
+      "optional": true,
+      "source_commit": "f51802ab31570675f8a5fd1d846b79d869538075",
+      "source_url": "https://raw.githubusercontent.com/Abdess/retrobios/f51802ab31570675f8a5fd1d846b79d869538075/bios/Microsoft/MSX/share/systemroms/sfg-05.rom",
+      "provenance": "Unmodified Yamaha SFG-05 music BIOS ROM. SHA-1 6680d7118d85418813f1db9449bf3e20942b16da matches the openMSX extension catalogue.",
+      "license": "Original copyright holders; no blanket source-code licence"
+    },
+    {
+      "id": "sound/ym2608_adpcm_rom.bin",
+      "path": "sound/ym2608_adpcm_rom.bin",
+      "size": 8192,
+      "sha256": "53afd0fa9c62eda3e2be939e23f3adf48a2af8ad37bb1640261726c5d5adeba8",
+      "optional": true,
+      "source_commit": "f88aeee6fffd8f350efbb823a25c564fa393ba97",
+      "source_url": "https://raw.githubusercontent.com/Abdess/retrobios/f88aeee6fffd8f350efbb823a25c564fa393ba97/bios/Arcade/FBNeo/ym2608_adpcm_rom.bin",
+      "provenance": "Unmodified Yamaha YM2608 internal rhythm data. SHA-1 50b6c3e288eaa12ad275d4f323267bb72b0445df; CRC-32 23c9e0d8.",
+      "license": "Original copyright holders; no blanket source-code licence"
+    },
+    {
+      "id": "sound/yrw801.rom",
+      "path": "sound/yrw801.rom",
+      "size": 2097152,
+      "sha256": "0481e861f639fa3d6a64a75b735035a54b0875d57aaae33fdbe400146c80423f",
+      "optional": true,
+      "source_commit": "3d5d5b601cbcf577d27d275cbad1a4074b503416",
+      "source_url": "https://raw.githubusercontent.com/Abdess/retrobios/3d5d5b601cbcf577d27d275cbad1a4074b503416/bios/Microsoft/MSX/openmsx/yrw801.rom",
+      "provenance": "Unmodified Yamaha YRW801 wave data ROM for MoonSound. SHA-1 32760893ce06dbe3930627755ba065cc3d8ec6ca; CRC-32 2a9d8d43",
+      "license": "Original copyright holders; no blanket source-code licence"
+    },
+    {
+      "id": "turbor/basic.rom",
+      "path": "turbor/basic.rom",
+      "size": 16384,
+      "sha256": "03bc4b020a79c151e1f9f13324ea9180cb30324b37b0c1a0eda90f310ba5abc8",
+      "source_offset": 344064,
+      "source_image_sha256": "eac1d06f7979ac86c4832fdfd27e3a24f3c49f535970ca241188dc92cfadbd76",
+      "license": "Original copyright holders; no blanket source-code licence"
+    },
+    {
+      "id": "turbor/bios.rom",
+      "path": "turbor/bios.rom",
+      "size": 16384,
+      "sha256": "2773a68640d009695d0ec738a51939a35380faaec92e0cc24ca0bdaac968ebb8",
+      "source_offset": 327680,
+      "source_image_sha256": "eac1d06f7979ac86c4832fdfd27e3a24f3c49f535970ca241188dc92cfadbd76",
+      "license": "Original copyright holders; no blanket source-code licence"
+    },
+    {
+      "id": "turbor/fm-midi.rom",
+      "path": "turbor/fm-midi.rom",
+      "size": 16384,
+      "sha256": "ddb783c9792af34afd58dfed611926deafa6eba225d62ab9dfdb2d49cc6ef1f8",
+      "source_offset": 507904,
+      "source_image_sha256": "eac1d06f7979ac86c4832fdfd27e3a24f3c49f535970ca241188dc92cfadbd76",
+      "license": "Original copyright holders; no blanket source-code licence"
+    },
+    {
+      "id": "turbor/opening.rom",
+      "path": "turbor/opening.rom",
+      "size": 16384,
+      "sha256": "af602b457b73d1c04275e02e07ed0b9561a3d4f523812890a8f6faf2ec01a810",
+      "optional": true,
+      "source_url": "https://raw.githubusercontent.com/Abdess/retrobios/f51802ab31570675f8a5fd1d846b79d869538075/bios/Microsoft/MSX/openmsx/fs-a1gt_firmware.rom",
+      "source_offset": 294912,
+      "source_image_sha256": "7eeacb763c39de7185b1ab8bbf9c625f1c5717444e20ea03d3ee2172dfeefe9f",
+      "provenance": "Unmodified Panasonic FS-A1GT Opening ROM from slot 0-3, page 1; SHA-256 matches an independent hardware dump",
+      "license": "Original copyright holders; no blanket source-code licence"
+    },
+    {
+      "id": "turbor/xbios.rom",
+      "path": "turbor/xbios.rom",
+      "size": 16384,
+      "sha256": "730e2e6e64cf8919308105365dd902eec984fcd61b3307eccdc0744b4407531d",
+      "source_offset": 458752,
+      "source_image_sha256": "eac1d06f7979ac86c4832fdfd27e3a24f3c49f535970ca241188dc92cfadbd76",
+      "license": "Original copyright holders; no blanket source-code licence"
+    }
+  ],
+  "assets": [
+    {
+      "path": "SymbOS/drivers/-VSXNOVA.DRV",
+      "size": 1256,
+      "sha256": "64ad07f65e05d243395193fb409e2e0c4b0e08ee7a23f61d1bd0e44ccb3cf2c4",
+      "source_url": "https://github.com/thumbelina-project/msxbox-new-3/tree/51b6dbf4a4039a8c0c9d538f255309326098d254/drivers/symbos",
+      "version": "2.0",
+      "provenance": "VSXNova SymbOS storage driver for whole disks and MBR primary FAT partitions, using buffered Virtual Disk at BDh. Identifies as VController. Built with SjASMPlus 1.24.0",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "SymbOS/drivers/NETD-VIR.EXE",
+      "size": 16961,
+      "sha256": "ba32e3daa32b8e77fa968c28be7308831b3f20c20d8804cbf2600b23fd283d9a",
+      "source_url": "https://github.com/thumbelina-project/msxbox-new-3/tree/68db683249b99b5ba70007b81279bead4852b94e/drivers/symbos/netd",
+      "version": "1.2 (Virtual adapter 1.2)",
+      "provenance": "Prodatron and SymbiosiS Network Daemon with the VSXNova buffered Virtual Ethernet driver and DHCP configuration. Built with SjASMPlus 1.24.0",
+      "license": "GPL-3.0-only"
+    },
+    {
+      "path": "media/msxcpm.dsk",
+      "size": 737280,
+      "sha256": "61607c2f8977c479fff2669880a5fd5cdbe035dbc7e85a5bf3a4931b8507cf47",
+      "source_image_sha256": "f6f6e540a50463ed38769b4044ff48c3187d517e81f565642fa0b2293f29d353",
+      "version": "Yamaha CP/M 2.2 NET-SHELL",
+      "provenance": "Yamaha teacher boot disk with the mapper and RAM disk fixes from VSXNova 07ce9f2; teacher NPIP accepts MSXVER 1 and above (two bytes at offset 0x1840C)",
+      "license": "Original copyright holders; no blanket source-code licence"
+    },
+    {
+      "path": "media/msxinet.dsk",
+      "size": 737280,
+      "sha256": "9f50d051dd394c86354577549cb560b64fc7ebd1eb18ed234c69fe62a5085a2f",
+      "source_url": "https://www.konamiman.com/msx/networking/msxinet.zip",
+      "provenance": "Unmodified MSXINET disk image from Konamiman's Networking Software collection",
+      "license": "Upstream terms apply to each program on the disk"
+    },
+    {
+      "path": "media/nextor-tools-3.0.dsk",
+      "size": 737280,
+      "sha256": "358848bffc8ff3bc4c41e7ed6725b6f331887e18b8cdaea8089ef344a4538bdc",
+      "source_url": "https://github.com/Konamiman/Nextor/releases/download/tools-disk-image-and-zip-for-Nextor-3.0.1/nextor.dsk",
+      "version": "3.0.1"
+    }
+  ]
+}
